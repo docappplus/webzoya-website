@@ -1,5 +1,7 @@
 # Webzoya website
 
+> © 2026 Webzoya. All rights reserved. This repository is public only for GitHub Pages hosting. See [LICENSE](LICENSE).
+
 Static website (plain HTML, CSS, JS). It needs no build step and can be hosted anywhere: Netlify, Vercel, GitHub Pages, Hostinger or cPanel.
 
 ## Files
