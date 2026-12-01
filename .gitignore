@@ -1,0 +1,9 @@
+# Private / internal files: keep off the public website
+.claude/
+tools/
+social/
+logo/build-logo.html
+logo/preview.html
+*.tmp
+Thumbs.db
+desktop.ini

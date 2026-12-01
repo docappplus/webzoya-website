@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /logo/build-logo.html
+Disallow: /logo/preview.html
+
+Sitemap: https://www.webzoya.com/sitemap.xml
