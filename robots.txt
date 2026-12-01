@@ -4,4 +4,4 @@ Disallow: /tools/
 Disallow: /logo/build-logo.html
 Disallow: /logo/preview.html
 
-Sitemap: https://www.webzoya.com/sitemap.xml
+Sitemap: https://webzoya.in/sitemap.xml
